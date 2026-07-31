@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rock · Paper · Scissors</title>
+<meta name="description" content="Play Rock Paper Scissors against the computer. Track wins, losses, and draws.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="desk">
+
+  <div class="paper-stack" aria-hidden="true">
+    <div class="sheet sheet-3"></div>
+    <div class="sheet sheet-2"></div>
+  </div>
+
+  <section class="sheet sheet-main">
+
+    <header>
+      <p class="eyebrow">A game played on paper since forever</p>
+      <h1>Rock<span class="dot">·</span>Paper<span class="dot">·</span>Scissors</h1>
+    </header>
+
+    <div class="tally" aria-label="Scoreboard">
+      <div class="tally-col">
+        <span class="tally-label">You</span>
+        <span class="tally-count" id="score-user">0</span>
+      </div>
+      <div class="tally-col tally-col--draw">
+        <span class="tally-label">Ties</span>
+        <span class="tally-count" id="score-draw">0</span>
+      </div>
+      <div class="tally-col">
+        <span class="tally-label">CPU</span>
+        <span class="tally-count" id="score-cpu">0</span>
+      </div>
+    </div>
+
+    <div class="ruled-line" aria-hidden="true"></div>
+
+    <section class="table" aria-live="off">
+      <div class="side">
+        <span class="side-tag">You played</span>
+        <div class="hand" id="hand-user">?</div>
+      </div>
+
+      <div class="stamp-zone">
+        <div class="stamp" id="stamp" role="status" aria-live="polite">
+          <span class="stamp-text" id="stamp-text">READY</span>
+        </div>
+      </div>
+
+      <div class="side">
+        <span class="side-tag">CPU played</span>
+        <div class="hand" id="hand-cpu">?</div>
+      </div>
+    </section>
+
+    <p class="hint" id="hint">Choose your move below</p>
+
+    <section class="choices">
+      <button class="choice-card" data-choice="rock" type="button" aria-label="Play Rock">
+        <span class="choice-icon" aria-hidden="true">&#9994;</span>
+        <span class="choice-name">Rock</span>
+      </button>
+      <button class="choice-card" data-choice="paper" type="button" aria-label="Play Paper">
+        <span class="choice-icon" aria-hidden="true">&#9995;</span>
+        <span class="choice-name">Paper</span>
+      </button>
+      <button class="choice-card" data-choice="scissors" type="button" aria-label="Play Scissors">
+        <span class="choice-icon" aria-hidden="true">&#9986;</span>
+        <span class="choice-name">Scissors</span>
+      </button>
+    </section>
+
+    <div class="reset-row">
+      <button class="reset-btn" id="reset-btn" type="button">Start a fresh sheet</button>
+    </div>
+
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
