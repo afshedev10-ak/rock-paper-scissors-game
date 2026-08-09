@@ -2,8 +2,8 @@
 
 A clean, fully responsive Rock Paper Scissors game built with vanilla HTML, CSS, and JavaScript — no frameworks, no libraries, no build step. Designed with a paper-craft / stationery theme to match the subject of the game itself.
 
-## Live Demo
-[https://afshedev10-game.netlify.app/]
+🔗 Live Demo
+https://afshedev10-game.netlify.app/
 
 
 ## Features
